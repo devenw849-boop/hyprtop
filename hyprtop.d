@@ -1,0 +1,1 @@
+/home/ohio/hyprtop/target/release/hyprtop: /home/ohio/hyprtop/src/logos.rs /home/ohio/hyprtop/src/main.rs /home/ohio/hyprtop/src/sys_info.rs /home/ohio/hyprtop/src/theme.rs /home/ohio/hyprtop/src/ui.rs /home/ohio/hyprtop/src/vendor_logos.rs
